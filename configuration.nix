@@ -60,7 +60,6 @@
       "claude"
       "cleanshot"
       "google-chrome"
-      "grok-bot"
       "handy"
       "obsidian"
       "orbstack"
