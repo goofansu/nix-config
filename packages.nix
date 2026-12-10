@@ -63,6 +63,7 @@ let
   unstable-packages = with pkgs-unstable; [
     # Development utilities
     devenv
+    kamal
   ];
 in
 {
