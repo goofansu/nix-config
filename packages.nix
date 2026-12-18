@@ -37,7 +37,7 @@ let
     nixpkgs-review
 
     # Node.js
-    nodejs
+    nodejs_26
     pnpm
     bun
 
