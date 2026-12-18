@@ -4,7 +4,10 @@
   programs.eza.enable = true;
   programs.fastfetch.enable = true;
   programs.fd.enable = true;
-  programs.fzf.enable = true;
+  programs.fzf = {
+    enable = true;
+    historyWidget.fish.command = ""; # Atuin owns Ctrl-R.
+  };
   programs.jq.enable = true;
   programs.mpv.enable = true;
   programs.pandoc.enable = true;

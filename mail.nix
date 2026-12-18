@@ -60,11 +60,15 @@ in
   programs.msmtp.enable = true;
   programs.notmuch = {
     enable = true;
-    new.tags = [
-      "unread"
-      "inbox"
-      "new"
-    ];
+    settings = {
+      new = {
+        tags = [
+          "unread"
+          "inbox"
+          "new"
+        ];
+      };
+    };
     hooks = {
       preNew = "${mbsync} home && ${mbsync} work";
       postNew = ''
