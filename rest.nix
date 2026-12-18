@@ -1,3 +1,4 @@
+{ pkgs, ... }:
 {
   programs.bat.enable = true;
   programs.btop.enable = true;
@@ -9,7 +10,26 @@
   programs.mpv.enable = true;
   programs.pandoc.enable = true;
   programs.ripgrep.enable = true;
-  programs.try.enable = true;
+  programs.try = {
+    enable = true;
+    package = pkgs.stdenvNoCC.mkDerivation (finalAttrs: {
+      pname = "try";
+      version = "0.1.0";
+      src = pkgs.fetchurl {
+        url = "https://github.com/goofansu/try/releases/download/v${finalAttrs.version}/try-aarch64-apple-darwin";
+        hash = "sha256-WCtbbiw3EDBMkWrEKYCv0ET+TlERFAEZ42zw3/KLpdA=";
+      };
+      dontUnpack = true;
+      dontFixup = true;
+      installPhase = ''
+        install -Dm755 "$src" "$out/bin/try"
+      '';
+      meta = {
+        mainProgram = "try";
+        platforms = [ "aarch64-darwin" ];
+      };
+    });
+  };
   programs.zoxide.enable = true;
 
   programs.direnv = {

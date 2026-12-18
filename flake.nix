@@ -15,8 +15,9 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # Keep the upstream shell integration, but use our own package.
     try = {
-      url = "github:goofansu/try";
+      url = "github:goofansu/try/v0.1.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

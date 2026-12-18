@@ -90,15 +90,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1787447698,
-        "narHash": "sha256-wj8ihobM/gv9hNe2JaOCmbY8ZdKzdpDeutqLVUNbabg=",
+        "lastModified": 1797563645,
+        "narHash": "sha256-ppRywlgNCDA1COdvguVVbORKLy7CHmn9+og2iKPJfMk=",
         "owner": "goofansu",
         "repo": "try",
-        "rev": "e0cdd75e135031a4f123ef49d4f6e4d51d1003f1",
+        "rev": "0802c9dd23623c733d0667c0374a40c6ee439b3e",
         "type": "github"
       },
       "original": {
         "owner": "goofansu",
+        "ref": "v0.1.0",
         "repo": "try",
         "type": "github"
       }
