@@ -1,4 +1,4 @@
-{ lib, try, ... }:
+{ lib, ... }:
 {
   home.username = lib.mkForce "james";
   home.homeDirectory = lib.mkForce "/Users/james";
@@ -6,7 +6,7 @@
   programs.home-manager.enable = true;
 
   imports = [
-    try.homeModules.default
+    ./modules/home-manager
 
     ./packages.nix
     ./fonts.nix

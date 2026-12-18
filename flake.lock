@@ -79,29 +79,7 @@
         "darwin": "darwin",
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs",
-        "nixpkgs-unstable": "nixpkgs-unstable",
-        "try": "try"
-      }
-    },
-    "try": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1797563645,
-        "narHash": "sha256-ppRywlgNCDA1COdvguVVbORKLy7CHmn9+og2iKPJfMk=",
-        "owner": "goofansu",
-        "repo": "try",
-        "rev": "0802c9dd23623c733d0667c0374a40c6ee439b3e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "goofansu",
-        "ref": "v0.1.0",
-        "repo": "try",
-        "type": "github"
+        "nixpkgs-unstable": "nixpkgs-unstable"
       }
     }
   },

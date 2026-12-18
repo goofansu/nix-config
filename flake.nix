@@ -14,12 +14,6 @@
       url = "github:nix-community/home-manager/release-26.05";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    # Keep the upstream shell integration, but use our own package.
-    try = {
-      url = "github:goofansu/try/v0.1.0";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
   };
 
   outputs =
@@ -27,7 +21,6 @@
       nixpkgs-unstable,
       darwin,
       home-manager,
-      try,
       ...
     }:
     let
@@ -49,7 +42,7 @@
               home-manager.useUserPackages = true;
               home-manager.users.james = import ./home.nix;
               home-manager.extraSpecialArgs = {
-                inherit pkgs-unstable try;
+                inherit pkgs-unstable;
               };
               home-manager.backupFileExtension = "backup";
             }
