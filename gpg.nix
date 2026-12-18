@@ -9,10 +9,6 @@
         source = ./gpg/pubkey.asc;
         trust = "ultimate";
       }
-      {
-        source = ./gpg/sr.ht_pubkey.asc;
-        trust = "full";
-      }
     ];
   };
 
